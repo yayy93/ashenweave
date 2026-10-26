@@ -1,6 +1,6 @@
-
 import Phaser from "phaser";
 import "./style.css";
+import { Client, Room } from "@colyseus/sdk";
 
 const TILE_WIDTH = 64;
 const TILE_HEIGHT = 32;
@@ -34,6 +34,107 @@ function toScreen(x: number, y: number): GridPoint {
 class WorldScene extends Phaser.Scene {
   private player!: Phaser.GameObjects.Container;
   private playerGrid: GridPoint = { x: 8, y: 8 };
+  private networkElapsed = 0;
+  private connected = false;
+  private room?: Room;
+  private remotePlayers = new Map<
+  string,
+  Phaser.GameObjects.Container
+>();
+
+private createRemotePlayer(): Phaser.GameObjects.Container {
+  const container = this.add.container(0, 0);
+  const art = this.add.graphics();
+
+  art.fillStyle(0x14241b, 0.35);
+  art.fillEllipse(0, 0, 30, 14);
+
+  art.fillStyle(0xb66bd1, 1);
+  art.fillPoints(
+    [
+      { x: -10, y: -23 },
+      { x: 10, y: -23 },
+      { x: 13, y: -5 },
+      { x: 0, y: 2 },
+      { x: -13, y: -5 },
+    ],
+    true,
+  );
+
+  art.fillStyle(0xe6bd91, 1);
+  art.fillCircle(0, -28, 8);
+
+  art.fillStyle(0x493052, 1);
+  art.fillPoints(
+    [
+      { x: -9, y: -29 },
+      { x: -5, y: -39 },
+      { x: 6, y: -39 },
+      { x: 10, y: -29 },
+      { x: 5, y: -32 },
+      { x: -5, y: -32 },
+    ],
+    true,
+  );
+
+  container.add(art);
+  return container;
+}
+
+private async connectMultiplayer(): Promise<void> {
+  try {
+    const client = new Client("ws://localhost:2567");
+    const room = await client.joinOrCreate("ashenweave");
+
+    this.room = room;
+
+    room.onMessage("players", (players: Record<
+      string,
+      { x: number; y: number }
+    >) => {
+      for (const [sessionId, position] of Object.entries(players)) {
+        // Your own character is already drawn locally.
+if (sessionId === room.sessionId) {
+  this.playerGrid.x = position.x;
+  this.playerGrid.y = position.y;
+  this.updatePlayerScreenPosition();
+  continue;
+}
+        let remote = this.remotePlayers.get(sessionId);
+
+        if (!remote) {
+          remote = this.createRemotePlayer();
+          this.remotePlayers.set(sessionId, remote);
+        }
+
+        const screen = toScreen(position.x, position.y);
+        remote.setPosition(screen.x, screen.y);
+        remote.setDepth((position.x + position.y) * 10 + 10);
+      }
+
+      // Remove characters that are no longer in the server's player list.
+      for (const [sessionId, remote] of this.remotePlayers) {
+        if (!(sessionId in players)) {
+          remote.destroy();
+          this.remotePlayers.delete(sessionId);
+        }
+      }
+    });
+
+    room.onLeave(() => {
+      this.connected = false;
+      this.statusText.setText("Disconnected from the frontier");
+    });
+
+    this.connected = true;
+    this.statusText.setText("Connected — entering the frontier...");
+    room.send("sync", {});
+  } catch (error) {
+    console.error("Could not connect to Ashenweave:", error);
+    this.statusText.setText("Offline — multiplayer unavailable");
+  }
+}
+
   private keys!: {
     up: Phaser.Input.Keyboard.Key;
     down: Phaser.Input.Keyboard.Key;
@@ -59,6 +160,9 @@ class WorldScene extends Phaser.Scene {
 
     this.cameras.main.setBounds(0, 0, 1280, 800);
     this.cameras.main.startFollow(this.player, true, 0.08, 0.08);
+
+    void this.connectMultiplayer();
+
   }
 
   private drawWorld(): void {
@@ -265,44 +369,55 @@ class WorldScene extends Phaser.Scene {
     );
   }
 
-  update(_time: number, delta: number): void {
-    const speed = 3.5;
-    const dt = Math.min(delta / 1000, 0.05);
 
-    let dx = 0;
-    let dy = 0;
 
-    if (this.keys.left.isDown || this.keys.a.isDown) dx -= 1;
-    if (this.keys.right.isDown || this.keys.d.isDown) dx += 1;
-    if (this.keys.up.isDown || this.keys.w.isDown) dy -= 1;
-    if (this.keys.down.isDown || this.keys.s.isDown) dy += 1;
 
-    // Normalize diagonal input so it isn't faster than straight movement.
-    if (dx !== 0 && dy !== 0) {
-      dx *= Math.SQRT1_2;
-      dy *= Math.SQRT1_2;
-    }
+update(_time: number, delta: number): void {
+  const speed = 3.5;
+  const dt = Math.min(delta / 1000, 0.05);
 
-    const nextX = this.playerGrid.x + dx * speed * dt;
-    const nextY = this.playerGrid.y + dy * speed * dt;
+  let dx = 0;
+  let dy = 0;
 
-    // Check axes separately so the player can slide along obstacles.
-    if (!this.isBlocked(nextX, this.playerGrid.y)) {
-      this.playerGrid.x = nextX;
-    }
+  if (this.keys.left.isDown || this.keys.a.isDown) dx -= 1;
+  if (this.keys.right.isDown || this.keys.d.isDown) dx += 1;
+  if (this.keys.up.isDown || this.keys.w.isDown) dy -= 1;
+  if (this.keys.down.isDown || this.keys.s.isDown) dy += 1;
 
-    if (!this.isBlocked(this.playerGrid.x, nextY)) {
-      this.playerGrid.y = nextY;
-    }
+  if (dx !== 0 && dy !== 0) {
+    dx *= Math.SQRT1_2;
+    dy *= Math.SQRT1_2;
+  }
 
-    this.updatePlayerScreenPosition();
+  const nextX = this.playerGrid.x + dx * speed * dt;
+  const nextY = this.playerGrid.y + dy * speed * dt;
 
-    if (dx !== 0 || dy !== 0) {
-      this.statusText.setText("Exploring the frontier...");
-    } else {
-      this.statusText.setText("The Fractured Frontier  •  Explore");
+  if (!this.isBlocked(nextX, this.playerGrid.y)) {
+    this.playerGrid.x = nextX;
+  }
+
+  if (!this.isBlocked(this.playerGrid.x, nextY)) {
+    this.playerGrid.y = nextY;
+  }
+
+  this.updatePlayerScreenPosition();
+
+  // Relay the locally calculated position to the multiplayer server.
+  if (this.connected && this.room) {
+    this.networkElapsed += delta;
+
+    if (this.networkElapsed >= 50) {
+      this.networkElapsed = 0;
+      this.room.send("move", {
+        x: this.playerGrid.x,
+        y: this.playerGrid.y,
+      });
     }
   }
+}
+
+
+
 }
 
 new Phaser.Game({
