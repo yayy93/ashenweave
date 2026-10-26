@@ -31,6 +31,14 @@ function toScreen(x: number, y: number): GridPoint {
   };
 }
 
+function toVectorPoints(
+  points: GridPoint[],
+): Phaser.Math.Vector2[] {
+  return points.map(
+    (point) => new Phaser.Math.Vector2(point.x, point.y),
+  );
+}
+
 class WorldScene extends Phaser.Scene {
   private player!: Phaser.GameObjects.Container;
   private playerGrid: GridPoint = { x: 8, y: 8 };
@@ -51,13 +59,13 @@ private createRemotePlayer(): Phaser.GameObjects.Container {
 
   art.fillStyle(0xb66bd1, 1);
   art.fillPoints(
-    [
+    toVectorPoints([
       { x: -10, y: -23 },
       { x: 10, y: -23 },
       { x: 13, y: -5 },
       { x: 0, y: 2 },
       { x: -13, y: -5 },
-    ],
+    ]),
     true,
   );
 
@@ -66,14 +74,14 @@ private createRemotePlayer(): Phaser.GameObjects.Container {
 
   art.fillStyle(0x493052, 1);
   art.fillPoints(
-    [
+    toVectorPoints([
       { x: -9, y: -29 },
       { x: -5, y: -39 },
       { x: 6, y: -39 },
       { x: 10, y: -29 },
       { x: 5, y: -32 },
       { x: -5, y: -32 },
-    ],
+    ]),
     true,
   );
 
@@ -128,7 +136,6 @@ if (sessionId === room.sessionId) {
 
     this.connected = true;
     this.statusText.setText("Connected — entering the frontier...");
-    room.send("sync", {});
   } catch (error) {
     console.error("Could not connect to Ashenweave:", error);
     this.statusText.setText("Offline — multiplayer unavailable");
@@ -179,23 +186,23 @@ if (sessionId === room.sessionId) {
 
         ground.fillStyle(color, 1);
         ground.fillPoints(
-          [
+          toVectorPoints([
             { x: screen.x, y: screen.y },
             { x: screen.x + TILE_WIDTH / 2, y: screen.y + TILE_HEIGHT / 2 },
             { x: screen.x, y: screen.y + TILE_HEIGHT },
             { x: screen.x - TILE_WIDTH / 2, y: screen.y + TILE_HEIGHT / 2 },
-          ],
+          ]),
           true,
         );
 
         ground.lineStyle(1, 0x203e31, 0.28);
         ground.strokePoints(
-          [
+          toVectorPoints([
             { x: screen.x, y: screen.y },
             { x: screen.x + TILE_WIDTH / 2, y: screen.y + TILE_HEIGHT / 2 },
             { x: screen.x, y: screen.y + TILE_HEIGHT },
             { x: screen.x - TILE_WIDTH / 2, y: screen.y + TILE_HEIGHT / 2 },
-          ],
+          ]),
           true,
         );
       }
@@ -230,14 +237,14 @@ if (sessionId === room.sessionId) {
 
         art.fillStyle(0x777f7a, 1);
         art.fillPoints(
-          [
+          toVectorPoints([
             { x: -19, y: -5 },
             { x: -12, y: -24 },
             { x: 4, y: -31 },
             { x: 20, y: -14 },
             { x: 16, y: 2 },
             { x: -8, y: 5 },
-          ],
+          ]),
           true,
         );
 
@@ -262,13 +269,13 @@ if (sessionId === room.sessionId) {
     // Body and cloak
     art.fillStyle(0x3479a8, 1);
     art.fillPoints(
-      [
+      toVectorPoints([
         { x: -10, y: -23 },
         { x: 10, y: -23 },
         { x: 13, y: -5 },
         { x: 0, y: 2 },
         { x: -13, y: -5 },
-      ],
+      ]),
       true,
     );
 
@@ -279,14 +286,14 @@ if (sessionId === room.sessionId) {
     // Hair / hood
     art.fillStyle(0x263b4b, 1);
     art.fillPoints(
-      [
+      toVectorPoints([
         { x: -9, y: -29 },
         { x: -5, y: -39 },
         { x: 6, y: -39 },
         { x: 10, y: -29 },
         { x: 5, y: -32 },
         { x: -5, y: -32 },
-      ],
+      ]),
       true,
     );
 
@@ -359,23 +366,13 @@ if (sessionId === room.sessionId) {
     this.player.setDepth((this.playerGrid.x + this.playerGrid.y) * 10 + 10);
   }
 
-  private isBlocked(x: number, y: number): boolean {
-    if (x < 0 || y < 0 || x >= MAP_SIZE || y >= MAP_SIZE) {
-      return true;
-    }
 
-    return BLOCKED_TILES.some(
-      (tile) => Math.hypot(tile.x - x, tile.y - y) < 0.65,
-    );
-  }
+
 
 
 
 
 update(_time: number, delta: number): void {
-  const speed = 3.5;
-  const dt = Math.min(delta / 1000, 0.05);
-
   let dx = 0;
   let dy = 0;
 
@@ -384,37 +381,16 @@ update(_time: number, delta: number): void {
   if (this.keys.up.isDown || this.keys.w.isDown) dy -= 1;
   if (this.keys.down.isDown || this.keys.s.isDown) dy += 1;
 
-  if (dx !== 0 && dy !== 0) {
-    dx *= Math.SQRT1_2;
-    dy *= Math.SQRT1_2;
-  }
-
-  const nextX = this.playerGrid.x + dx * speed * dt;
-  const nextY = this.playerGrid.y + dy * speed * dt;
-
-  if (!this.isBlocked(nextX, this.playerGrid.y)) {
-    this.playerGrid.x = nextX;
-  }
-
-  if (!this.isBlocked(this.playerGrid.x, nextY)) {
-    this.playerGrid.y = nextY;
-  }
-
-  this.updatePlayerScreenPosition();
-
-  // Relay the locally calculated position to the multiplayer server.
   if (this.connected && this.room) {
     this.networkElapsed += delta;
 
     if (this.networkElapsed >= 50) {
       this.networkElapsed = 0;
-      this.room.send("move", {
-        x: this.playerGrid.x,
-        y: this.playerGrid.y,
-      });
+      this.room.send("move", { dx, dy });
     }
   }
 }
+
 
 
 
