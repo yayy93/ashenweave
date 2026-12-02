@@ -1,0 +1,12 @@
+{
+  "id": "royal-guard",
+  "source": "art/reference/Warriors.png",
+  "notes": "White-cloaked Royal Guard turnaround (top right of Warriors.png). Meskerem in RoyalGuard.png is a separate design and is not used here.",
+  "exportScale": 0.425,
+  "output": "public/assets/characters/royal-guard.png",
+  "views": [
+    { "name": "front", "crop": [815, 62, 170, 418], "anchorX": 911 },
+    { "name": "side", "crop": [985, 95, 107, 385], "anchorX": 1045 },
+    { "name": "back", "crop": [1098, 95, 174, 385], "anchorX": 1178 }
+  ]
+}

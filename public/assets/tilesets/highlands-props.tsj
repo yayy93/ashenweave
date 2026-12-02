@@ -1,0 +1,1136 @@
+{
+ "tiledversion": "1.11.2",
+ "version": "1.10",
+ "type": "tileset",
+ "name": "highlands-props",
+ "class": "",
+ "columns": 0,
+ "grid": {
+  "height": 1,
+  "orientation": "orthogonal",
+  "width": 1
+ },
+ "margin": 0,
+ "spacing": 0,
+ "tilecount": 30,
+ "tilewidth": 640,
+ "tileheight": 416,
+ "objectalignment": "bottomleft",
+ "properties": [
+  {
+   "name": "placeholder",
+   "type": "bool",
+   "value": true
+  }
+ ],
+ "tiles": [
+  {
+   "id": 0,
+   "image": "highlands-props/tree-juniper.png",
+   "imagewidth": 128,
+   "imageheight": 176,
+   "type": "tree",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "tree-juniper"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 42,
+      "y": 140,
+      "width": 44,
+      "height": 44
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 1,
+   "image": "highlands-props/tree-acacia.png",
+   "imagewidth": 192,
+   "imageheight": 160,
+   "type": "tree",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "tree-acacia"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 78,
+      "y": 130,
+      "width": 36,
+      "height": 36
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 2,
+   "image": "highlands-props/tree-dead.png",
+   "imagewidth": 128,
+   "imageheight": 160,
+   "type": "tree",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "tree-dead"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 48,
+      "y": 132,
+      "width": 32,
+      "height": 32
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 3,
+   "image": "highlands-props/giant-lobelia.png",
+   "imagewidth": 64,
+   "imageheight": 128,
+   "type": "plant",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "giant-lobelia"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 20,
+      "y": 106,
+      "width": 24,
+      "height": 24
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 4,
+   "image": "highlands-props/bush.png",
+   "imagewidth": 64,
+   "imageheight": 56,
+   "type": "plant",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "bush"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "image": "highlands-props/heather-clump.png",
+   "imagewidth": 64,
+   "imageheight": 40,
+   "type": "plant",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "heather-clump"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "image": "highlands-props/rock-large.png",
+   "imagewidth": 128,
+   "imageheight": 96,
+   "type": "rock",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "rock-large"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 14,
+      "y": 50,
+      "width": 100,
+      "height": 44
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 7,
+   "image": "highlands-props/rock-small.png",
+   "imagewidth": 64,
+   "imageheight": 48,
+   "type": "rock",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "rock-small"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 14,
+      "y": 16,
+      "width": 36,
+      "height": 36
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 8,
+   "image": "highlands-props/rock-outcrop.png",
+   "imagewidth": 192,
+   "imageheight": 128,
+   "type": "rock",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "rock-outcrop"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 18,
+      "y": 108,
+      "polygon": [
+       {
+        "x": 0,
+        "y": 0
+       },
+       {
+        "x": 22,
+        "y": -42
+       },
+       {
+        "x": 82,
+        "y": -54
+       },
+       {
+        "x": 146,
+        "y": -38
+       },
+       {
+        "x": 162,
+        "y": 0
+       },
+       {
+        "x": 78,
+        "y": 14
+       }
+      ]
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 9,
+   "image": "highlands-props/house-round.png",
+   "imagewidth": 192,
+   "imageheight": 208,
+   "type": "building",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "house-round"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 22,
+      "y": 140,
+      "width": 148,
+      "height": 60
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 10,
+   "image": "highlands-props/house-long.png",
+   "imagewidth": 256,
+   "imageheight": 208,
+   "type": "building",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "house-long"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 16,
+      "y": 128,
+      "width": 224,
+      "height": 64
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 11,
+   "image": "highlands-props/granary.png",
+   "imagewidth": 96,
+   "imageheight": 128,
+   "type": "building",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "granary"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 22,
+      "y": 86,
+      "width": 52,
+      "height": 52
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 12,
+   "image": "highlands-props/well.png",
+   "imagewidth": 96,
+   "imageheight": 96,
+   "type": "structure",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "well"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 22,
+      "y": 42,
+      "width": 52,
+      "height": 52
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 13,
+   "image": "highlands-props/market-stall.png",
+   "imagewidth": 128,
+   "imageheight": 120,
+   "type": "structure",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "market-stall"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 10,
+      "y": 82,
+      "width": 108,
+      "height": 30
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 14,
+   "image": "highlands-props/fence-horizontal.png",
+   "imagewidth": 64,
+   "imageheight": 40,
+   "type": "fence",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "fence-horizontal"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "low",
+      "x": 0,
+      "y": 26,
+      "width": 64,
+      "height": 10
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 15,
+   "image": "highlands-props/fence-vertical.png",
+   "imagewidth": 24,
+   "imageheight": 80,
+   "type": "fence",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "fence-vertical"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "low",
+      "x": 6,
+      "y": 4,
+      "width": 12,
+      "height": 74
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 16,
+   "image": "highlands-props/signpost.png",
+   "imagewidth": 48,
+   "imageheight": 88,
+   "type": "structure",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "signpost"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 16,
+      "y": 72,
+      "width": 16,
+      "height": 16
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 17,
+   "image": "highlands-props/log-bench.png",
+   "imagewidth": 96,
+   "imageheight": 40,
+   "type": "furniture",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "log-bench"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "low",
+      "x": 6,
+      "y": 18,
+      "width": 84,
+      "height": 16
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 18,
+   "image": "highlands-props/gathering-fire.png",
+   "imagewidth": 80,
+   "imageheight": 64,
+   "type": "structure",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "gathering-fire"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "low",
+      "ellipse": true,
+      "x": 20,
+      "y": 20,
+      "width": 40,
+      "height": 40
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 19,
+   "image": "highlands-props/clay-pots.png",
+   "imagewidth": 64,
+   "imageheight": 56,
+   "type": "furniture",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "clay-pots"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "low",
+      "ellipse": true,
+      "x": 18,
+      "y": 30,
+      "width": 28,
+      "height": 28
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 20,
+   "image": "highlands-props/teff-stack.png",
+   "imagewidth": 80,
+   "imageheight": 80,
+   "type": "furniture",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "teff-stack"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 22,
+      "y": 46,
+      "width": 36,
+      "height": 36
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 21,
+   "image": "highlands-props/banner-pole.png",
+   "imagewidth": 48,
+   "imageheight": 160,
+   "type": "structure",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "banner-pole"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 16,
+      "y": 144,
+      "width": 16,
+      "height": 16
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 22,
+   "image": "highlands-props/cart.png",
+   "imagewidth": 128,
+   "imageheight": 80,
+   "type": "furniture",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "cart"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 14,
+      "y": 44,
+      "width": 100,
+      "height": 28
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 23,
+   "image": "highlands-props/stele.png",
+   "imagewidth": 64,
+   "imageheight": 256,
+   "type": "ruin",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "stele"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 14,
+      "y": 232,
+      "width": 36,
+      "height": 18
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 24,
+   "image": "highlands-props/stele-fallen.png",
+   "imagewidth": 192,
+   "imageheight": 64,
+   "type": "ruin",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "stele-fallen"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 10,
+      "y": 26,
+      "width": 172,
+      "height": 30
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 25,
+   "image": "highlands-props/ruin-wall.png",
+   "imagewidth": 192,
+   "imageheight": 128,
+   "type": "ruin",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "ruin-wall"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 8,
+      "y": 92,
+      "width": 176,
+      "height": 28
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 26,
+   "image": "highlands-props/ruin-pillar.png",
+   "imagewidth": 64,
+   "imageheight": 144,
+   "type": "ruin",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "ruin-pillar"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 18,
+      "y": 116,
+      "width": 28,
+      "height": 28
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 27,
+   "image": "highlands-props/watchtower.png",
+   "imagewidth": 224,
+   "imageheight": 416,
+   "type": "landmark",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "watchtower"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "ellipse": true,
+      "x": 26,
+      "y": 346,
+      "width": 172,
+      "height": 60
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 28,
+   "image": "highlands-props/mountain-amba.png",
+   "imagewidth": 640,
+   "imageheight": 384,
+   "type": "mountain",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "mountain-amba"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 20,
+      "y": 372,
+      "polygon": [
+       {
+        "x": 0,
+        "y": 0
+       },
+       {
+        "x": 40,
+        "y": -72
+       },
+       {
+        "x": 560,
+        "y": -72
+       },
+       {
+        "x": 604,
+        "y": 0
+       }
+      ]
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "id": 29,
+   "image": "highlands-props/mountain-peak.png",
+   "imagewidth": 512,
+   "imageheight": 384,
+   "type": "mountain",
+   "properties": [
+    {
+     "name": "name",
+     "type": "string",
+     "value": "mountain-peak"
+    }
+   ],
+   "objectgroup": {
+    "draworder": "index",
+    "name": "",
+    "objects": [
+     {
+      "id": 1,
+      "name": "",
+      "rotation": 0,
+      "visible": true,
+      "type": "",
+      "x": 20,
+      "y": 372,
+      "polygon": [
+       {
+        "x": 0,
+        "y": 0
+       },
+       {
+        "x": 100,
+        "y": -82
+       },
+       {
+        "x": 380,
+        "y": -82
+       },
+       {
+        "x": 476,
+        "y": 0
+       }
+      ]
+     }
+    ],
+    "opacity": 1,
+    "type": "objectgroup",
+    "visible": true,
+    "x": 0,
+    "y": 0
+   }
+  }
+ ]
+}

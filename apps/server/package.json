@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-  "dev": "tsx watch src/index.ts",
-  "build": "tsc --noEmit"
-},
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc --noEmit"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -18,5 +18,8 @@
   "dependencies": {
     "@colyseus/ws-transport": "^0.18.1",
     "colyseus": "^0.18.1"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

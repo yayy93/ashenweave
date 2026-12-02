@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashenweave — character lab</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <style>
+      #lab { position: fixed; right: 14px; top: 14px; width: 260px; background: rgba(20,16,12,0.86); border: 1px solid rgba(201,160,70,0.6); border-radius: 6px; padding: 12px; color: #f2e8d2; font: 13px system-ui, sans-serif; }
+      #lab h3 { margin: 8px 0 6px; font: 15px Georgia, serif; color: #ecd9a8; }
+      #lab button, #lab select { margin: 2px; background: #2c2216; color: #f2e8d2; border: 1px solid #7a6440; border-radius: 3px; padding: 3px 7px; font: 12px system-ui; cursor: pointer; }
+      #lab button.on { background: #6a4f22; }
+      #lab label { display: block; margin: 3px 0; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="lab"></div>
+    <div id="loading"><div class="loading-title">ASHENWEAVE</div><div class="loading-text">Loading the character lab…</div></div>
+    <script type="module" src="/src/lab.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,349 @@
+[
+  {
+    "id": "shrub_02",
+    "kind": "model",
+    "name": "Shrub 02",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "source": "https://polyhaven.com/a/shrub_02",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "shrub_04",
+    "kind": "model",
+    "name": "Shrub 04",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "source": "https://polyhaven.com/a/shrub_04",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wild_rooibos_bush",
+    "kind": "model",
+    "name": "Wild Rooibos Bush",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/wild_rooibos_bush",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "flower_gazania",
+    "kind": "model",
+    "name": "Flower Gazania",
+    "authors": [
+      "James Ray Cock",
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/flower_gazania",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "flower_ursinia",
+    "kind": "model",
+    "name": "Flower Ursinia",
+    "authors": [
+      "Jenelle van Heerden",
+      "Rico Cilliers"
+    ],
+    "source": "https://polyhaven.com/a/flower_ursinia",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "namaqualand_boulder_03",
+    "kind": "model",
+    "name": "Namaqualand Boulder 03",
+    "authors": [
+      "Dario Barresi",
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/namaqualand_boulder_03",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rock_07",
+    "kind": "model",
+    "name": "Rock 07",
+    "authors": [
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/rock_07",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rock_09",
+    "kind": "model",
+    "name": "Rock 09",
+    "authors": [
+      "Jenelle van Heerden"
+    ],
+    "source": "https://polyhaven.com/a/rock_09",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "stone_fire_pit",
+    "kind": "model",
+    "name": "Stone Fire Pit",
+    "authors": [
+      "Sebastian Platen"
+    ],
+    "source": "https://polyhaven.com/a/stone_fire_pit",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "planter_pot_clay",
+    "kind": "model",
+    "name": "Planter Pot Clay",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "source": "https://polyhaven.com/a/planter_pot_clay",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wicker_basket_01",
+    "kind": "model",
+    "name": "Wicker Basket 01",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_bucket_01",
+    "kind": "model",
+    "name": "Wooden Bucket 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "source": "https://polyhaven.com/a/wooden_bucket_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_crate_01",
+    "kind": "model",
+    "name": "Wooden Crate 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_stool_01",
+    "kind": "model",
+    "name": "Wooden Stool 01",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "source": "https://polyhaven.com/a/wooden_stool_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "tree_stump_01",
+    "kind": "model",
+    "name": "Tree Stump 01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/tree_stump_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "dry_branches_medium_01",
+    "kind": "model",
+    "name": "Dry Branches Medium 01",
+    "authors": [
+      "Rico Cilliers"
+    ],
+    "source": "https://polyhaven.com/a/dry_branches_medium_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_bowl_02",
+    "kind": "model",
+    "name": "Wooden Bowl 02",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "source": "https://polyhaven.com/a/wooden_bowl_02",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_barrels_01",
+    "kind": "model",
+    "name": "Wooden Barrels 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wooden_lantern_01",
+    "kind": "model",
+    "name": "Wooden Lantern 01",
+    "authors": [
+      "James Ray Cock"
+    ],
+    "source": "https://polyhaven.com/a/wooden_lantern_01",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "wicker_basket_02",
+    "kind": "model",
+    "name": "Wicker Basket 02",
+    "authors": [
+      "Kuutti Siitonen"
+    ],
+    "source": "https://polyhaven.com/a/wicker_basket_02",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "reed_roof_04",
+    "kind": "texture",
+    "name": "Reed Roof 04",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/reed_roof_04",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "stone_wall",
+    "kind": "texture",
+    "name": "Stone Wall",
+    "authors": [
+      "Charlotte Baglioni",
+      "Dario Barresi"
+    ],
+    "source": "https://polyhaven.com/a/stone_wall",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rustic_stone_wall",
+    "kind": "texture",
+    "name": "Rustic Stone Wall",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "source": "https://polyhaven.com/a/rustic_stone_wall",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "cobblestone_floor_04",
+    "kind": "texture",
+    "name": "Cobblestone Floor 04",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/cobblestone_floor_04",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "leafy_grass",
+    "kind": "texture",
+    "name": "Leafy Grass",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "dirt_floor",
+    "kind": "texture",
+    "name": "Dirt Floor",
+    "authors": [
+      "eye-candy.xyz"
+    ],
+    "source": "https://polyhaven.com/a/dirt_floor",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rough_wood",
+    "kind": "texture",
+    "name": "Rough Wood",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "patterned_clay_plaster",
+    "kind": "texture",
+    "name": "Patterned Clay Plaster",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "source": "https://polyhaven.com/a/patterned_clay_plaster",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "bark_brown_02",
+    "kind": "texture",
+    "name": "Bark Brown 02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/bark_brown_02",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "withered_grass",
+    "kind": "texture",
+    "name": "Withered Grass",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "source": "https://polyhaven.com/a/withered_grass",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rocky_trail",
+    "kind": "texture",
+    "name": "Rocky Trail",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "source": "https://polyhaven.com/a/rocky_trail",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "grass_path_2",
+    "kind": "texture",
+    "name": "Grass Path 2",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "source": "https://polyhaven.com/a/grass_path_2",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "rustig_koppie_puresky",
+    "kind": "hdri",
+    "name": "Rustig Koppie (Pure Sky)",
+    "authors": [
+      "Greg Zaal",
+      "Jarod Guest"
+    ],
+    "source": "https://polyhaven.com/a/rustig_koppie_puresky",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "quaternius-universal-animation-library",
+    "kind": "character",
+    "name": "Universal Animation Library (Standard): mannequin and 46 animations",
+    "authors": [
+      "Quaternius"
+    ],
+    "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+    "download": "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip",
+    "license": "CC0 1.0"
+  }
+]

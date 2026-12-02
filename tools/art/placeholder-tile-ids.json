@@ -1,0 +1,43 @@
+{
+ "terrainExtras": {
+  "grass-flowers-yellow": 256,
+  "grass-flowers-red": 257,
+  "grass-tall": 258,
+  "farmland-golden": 259,
+  "farmland-young": 260,
+  "crag": 261,
+  "collision-marker": 262
+ },
+ "props": {
+  "tree-juniper": 0,
+  "tree-acacia": 1,
+  "tree-dead": 2,
+  "giant-lobelia": 3,
+  "bush": 4,
+  "heather-clump": 5,
+  "rock-large": 6,
+  "rock-small": 7,
+  "rock-outcrop": 8,
+  "house-round": 9,
+  "house-long": 10,
+  "granary": 11,
+  "well": 12,
+  "market-stall": 13,
+  "fence-horizontal": 14,
+  "fence-vertical": 15,
+  "signpost": 16,
+  "log-bench": 17,
+  "gathering-fire": 18,
+  "clay-pots": 19,
+  "teff-stack": 20,
+  "banner-pole": 21,
+  "cart": 22,
+  "stele": 23,
+  "stele-fallen": 24,
+  "ruin-wall": 25,
+  "ruin-pillar": 26,
+  "watchtower": 27,
+  "mountain-amba": 28,
+  "mountain-peak": 29
+ }
+}

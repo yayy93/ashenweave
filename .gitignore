@@ -27,3 +27,5 @@ node_modules/
 dist/
 .env
 .DS_Store
+# Development database and backups (apps/server/data/)
+apps/server/data/

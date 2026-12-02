@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- Dev tool: bakes the CC0 sky map (.hdr) into Babylon's prefiltered .env
+     format for image-based lighting. Open it with the dev server running;
+     window.__env holds the result as base64 (the asset fetch workflow saves it
+     to public/assets/third-party/polyhaven/hdris/<id>.env). -->
+<html><body><canvas id="c" width="64" height="64"></canvas>
+<script type="module">
+  import { Engine, Scene, HDRCubeTexture, CreateEnvTextureAsync } from "@babylonjs/core";
+  const id = new URLSearchParams(location.search).get("id") ?? "rustig_koppie_puresky";
+  const engine = new Engine(document.getElementById("c"), false, { preserveDrawingBuffer: true });
+  const scene = new Scene(engine);
+  const hdr = new HDRCubeTexture(`/assets/third-party/polyhaven/hdris/${id}.hdr`, scene, 256, false, true, false, true);
+  hdr.onLoadObservable.addOnce(async () => {
+    const buffer = await CreateEnvTextureAsync(hdr, { imageType: "image/png" });
+    let binary = "";
+    const bytes = new Uint8Array(buffer);
+    for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    window.__env = btoa(binary);
+  });
+</script></body></html>

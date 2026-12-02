@@ -1,0 +1,48 @@
+{
+  "license": "CC0 1.0",
+  "author": "Quaternius",
+  "sources": [
+    "https://quaternius.com/packs/universalbasecharacters.html",
+    "https://quaternius.com/packs/modularcharacteroutfitsfantasy.html"
+  ],
+  "bases": [
+    "Superhero_Male_FullBody",
+    "Superhero_Female_FullBody"
+  ],
+  "hair": [
+    "Hair_SimpleParted",
+    "Hair_Buns",
+    "Hair_Long",
+    "Hair_Buzzed",
+    "Hair_BuzzedFemale",
+    "Hair_Beard",
+    "Eyebrows_Regular",
+    "Eyebrows_Female"
+  ],
+  "outfitParts": [
+    "Male_Peasant_Arms",
+    "Male_Peasant_Body",
+    "Male_Peasant_Legs",
+    "Male_Peasant_Feet",
+    "Male_Ranger_Arms",
+    "Male_Ranger_Body",
+    "Male_Ranger_Legs",
+    "Male_Ranger_Feet_Boots",
+    "Male_Ranger_Head_Hood",
+    "Male_Ranger_Acc_Pauldron",
+    "Female_Peasant_Arms",
+    "Female_Peasant_Body",
+    "Female_Peasant_Legs",
+    "Female_Peasant_Feet",
+    "Female_Ranger_Arms",
+    "Female_Ranger_Body",
+    "Female_Ranger_Legs",
+    "Female_Ranger_Feet",
+    "Female_Ranger_Head_Hood",
+    "Female_Ranger_Acc_Pauldrons"
+  ],
+  "highlandVariants": [
+    "T_Peasant_Highland_BaseColor.jpg (derived)",
+    "T_Ranger_Highland_BaseColor.jpg (derived)"
+  ]
+}
